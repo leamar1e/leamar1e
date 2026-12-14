@@ -1,6 +1,6 @@
 # Hi, I'm Lea 👋
 
-Business Information Systems student @ DHBW Mannheim & working @ SAP.
+Business Information Systems student @ DHBW Mannheim & working @ SAP. <br>
 At SAP I prototype AI features, such as an agent for compliance checks, and I'm writing my bachelor thesis on AI-based content tagging.
 
 🎓 **Bachelor thesis @ SAP:** automated content tagging with SAP RPT-1 (tabular foundation model) and LLMs, routed by model confidence <br>
