@@ -3,13 +3,16 @@
   <img src="assets/header-light.svg" width="100%" alt="Lea Dennhardt: Business AI, data and UX">
 </picture>
 
-Business Information Systems student @ DHBW Mannheim & working @ SAP. <br>
+## About Me
+
+Business Information Systems student @ DHBW Mannheim & working @ SAP <br>
+
 At SAP I prototype AI features, such as an agent for compliance checks, and I'm writing my bachelor thesis on AI-based content tagging.
 
 🎓 **Bachelor thesis @ SAP:** automated content tagging with SAP RPT-1 (tabular foundation model) and LLMs, routed by model confidence <br>
 🧠 **SAP & AI:** SAP Joule (Joule Functions & Skills), AI agents, LLMs, SAP S/4HANA, SAP Fiori <br>
-💬 **Ask me about** F1 tyre strategy, UX design or building with SAP Joule <br>
-⚡ **Fun fact:** before switching to tech, I studied Economics and Korean Studies (안녕하세요!), and I do pilates<br>
+💬 **Ask me about** Connecting Sport and Data, UX design or building Agents <br>
+⚡ **Fun fact:** before switching to tech, I studied Economics and Korean Studies (안녕하세요!)<br>
 
 
 ## Tech Stack
