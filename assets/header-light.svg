@@ -28,19 +28,19 @@
 </g>
 <text x="52" y="206" class="s1">Business AI · data · UX</text>
 <g class="pin" style="animation-delay:0.70s">
-  <rect x="578" y="58" width="260" height="30" rx="8" fill="#8D192B" opacity="0.10"/>
-  <rect x="576" y="56" width="260" height="30" rx="8" fill="#FFFFFF"/>
-  <text x="589" y="75.5" class="b" textLength="234" lengthAdjust="spacingAndGlyphs">User research for a mobile Joule UI</text>
-  <circle cx="554" cy="71" r="14" fill="#B71F36"/>
-  <rect x="540" y="71" width="14" height="14" fill="#B71F36"/>
-  <text x="554" y="76" class="a" text-anchor="middle">L</text>
+  <rect x="598" y="58" width="200" height="30" rx="8" fill="#8D192B" opacity="0.10"/>
+  <rect x="596" y="56" width="200" height="30" rx="8" fill="#FFFFFF"/>
+  <text x="609" y="75.5" class="b" textLength="174" lengthAdjust="spacingAndGlyphs">Modeling F1 tyre wear data</text>
+  <circle cx="574" cy="71" r="14" fill="#B71F36"/>
+  <rect x="560" y="71" width="14" height="14" fill="#B71F36"/>
+  <text x="574" y="76" class="a" text-anchor="middle">L</text>
 </g>
 <g class="pin" style="animation-delay:0.95s">
-  <rect x="598" y="126" width="240" height="30" rx="8" fill="#8D192B" opacity="0.10"/>
-  <rect x="596" y="124" width="240" height="30" rx="8" fill="#FFFFFF"/>
-  <text x="609" y="143.5" class="b" textLength="214" lengthAdjust="spacingAndGlyphs">Designed DHBW&#x27;s app store wizard</text>
-  <circle cx="574" cy="139" r="14" fill="#B71F36"/>
-  <rect x="560" y="139" width="14" height="14" fill="#B71F36"/>
-  <text x="574" y="144" class="a" text-anchor="middle">L</text>
+  <rect x="550" y="126" width="287" height="30" rx="8" fill="#8D192B" opacity="0.10"/>
+  <rect x="548" y="124" width="287" height="30" rx="8" fill="#FFFFFF"/>
+  <text x="561" y="143.5" class="b" textLength="261" lengthAdjust="spacingAndGlyphs">User Research for a mobile SAP Joule UI</text>
+  <circle cx="526" cy="139" r="14" fill="#B71F36"/>
+  <rect x="512" y="139" width="14" height="14" fill="#B71F36"/>
+  <text x="526" y="144" class="a" text-anchor="middle">L</text>
 </g>
 </svg>
