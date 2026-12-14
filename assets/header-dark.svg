@@ -36,9 +36,9 @@
   <text x="574" y="76" class="a" text-anchor="middle">L</text>
 </g>
 <g class="pin" style="animation-delay:0.95s">
-  <rect x="550" y="126" width="287" height="30" rx="8" fill="#000000" opacity="0.10"/>
-  <rect x="548" y="124" width="287" height="30" rx="8" fill="#33232A"/>
-  <text x="561" y="143.5" class="b" textLength="261" lengthAdjust="spacingAndGlyphs">User Research for a mobile SAP Joule UI</text>
+  <rect x="550" y="126" width="260" height="30" rx="8" fill="#000000" opacity="0.10"/>
+  <rect x="548" y="124" width="260" height="30" rx="8" fill="#33232A"/>
+  <text x="561" y="143.5" class="b" textLength="234" lengthAdjust="spacingAndGlyphs">User Research for a mobile Joule UI</text>
   <circle cx="526" cy="139" r="14" fill="#E0566A"/>
   <rect x="512" y="139" width="14" height="14" fill="#E0566A"/>
   <text x="526" y="144" class="a" text-anchor="middle">L</text>
