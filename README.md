@@ -1,4 +1,7 @@
-# Hi, I'm Lea! 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Lea Dennhardt: Business AI, data and UX">
+</picture>
 
 Business Information Systems student @ DHBW Mannheim & working @ SAP. <br>
 At SAP I prototype AI features, such as an agent for compliance checks, and I'm writing my bachelor thesis on AI-based content tagging.
@@ -11,15 +14,20 @@ At SAP I prototype AI features, such as an agent for compliance checks, and I'm 
 
 ## Tech Stack
 
-**Languages:** ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+**Languages**<br>
+![TypeScript](https://img.shields.io/badge/TypeScript-E9D8D4?style=flat-square&logo=typescript&logoColor=8D192B) ![JavaScript](https://img.shields.io/badge/JavaScript-E9D8D4?style=flat-square&logo=javascript&logoColor=8D192B) ![Python](https://img.shields.io/badge/Python-E9D8D4?style=flat-square&logo=python&logoColor=8D192B) ![Java](https://img.shields.io/badge/Java-E9D8D4?style=flat-square&logo=openjdk&logoColor=8D192B)
 
-**Frameworks & Libraries:** ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white)
+**Frameworks & Libraries**<br>
+![React](https://img.shields.io/badge/React-E9D8D4?style=flat-square&logo=react&logoColor=8D192B) ![Electron.js](https://img.shields.io/badge/Electron.js-E9D8D4?style=flat-square&logo=Electron&logoColor=8D192B) ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-E9D8D4?style=flat-square&logo=tailwind-css&logoColor=8D192B) ![Vite](https://img.shields.io/badge/Vite-E9D8D4?style=flat-square&logo=vite&logoColor=8D192B) ![React Query](https://img.shields.io/badge/React%20Query-E9D8D4?style=flat-square&logo=react%20query&logoColor=8D192B)
 
-**Data & ML:** ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
+**Data & ML**<br>
+![Pandas](https://img.shields.io/badge/Pandas-E9D8D4?style=flat-square&logo=pandas&logoColor=8D192B) ![NumPy](https://img.shields.io/badge/NumPy-E9D8D4?style=flat-square&logo=numpy&logoColor=8D192B) ![scikit-learn](https://img.shields.io/badge/scikit--learn-E9D8D4?style=flat-square&logo=scikit-learn&logoColor=8D192B) ![Matplotlib](https://img.shields.io/badge/Matplotlib-E9D8D4?style=flat-square&logo=Matplotlib&logoColor=8D192B)
 
-**Testing & DevOps:** ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+**Testing & DevOps**<br>
+![Vitest](https://img.shields.io/badge/Vitest-E9D8D4?style=flat-square&logo=vitest&logoColor=8D192B) ![Playwright](https://img.shields.io/badge/Playwright-E9D8D4?style=flat-square&logo=playwright&logoColor=8D192B) ![Docker](https://img.shields.io/badge/Docker-E9D8D4?style=flat-square&logo=docker&logoColor=8D192B) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-E9D8D4?style=flat-square&logo=githubactions&logoColor=8D192B) ![Git](https://img.shields.io/badge/Git-E9D8D4?style=flat-square&logo=git&logoColor=8D192B)
 
-**Design & Tools:** ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
+**Design & Tools**<br>
+![Figma](https://img.shields.io/badge/Figma-E9D8D4?style=flat-square&logo=figma&logoColor=8D192B) ![Jira](https://img.shields.io/badge/Jira-E9D8D4?style=flat-square&logo=jira&logoColor=8D192B)
 
 ## Projects
 
@@ -30,4 +38,4 @@ At SAP I prototype AI features, such as an agent for compliance checks, and I'm 
 </p>
 
 ## Contact
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leadennhardt)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-E9D8D4?style=flat-square&logo=linkedin&logoColor=8D192B)](https://www.linkedin.com/in/leadennhardt)

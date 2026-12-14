@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="232" viewBox="0 0 860 232" role="img" aria-label="Lea Dennhardt: Business AI · data · UX">
+<title>Lea Dennhardt: Business AI · data · UX</title>
+<defs><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#DFC6C0"/></pattern></defs>
+<style>
+.n{font:700 60px 'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#8D192B;letter-spacing:-1px}
+.s1{font:600 19px 'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#862931}
+.s2{font:400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#A86A72}
+.f{font:500 11px 'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#A86A72}
+.d{font:600 11px 'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#FFFFFF}
+.b{font:400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#4A1219}
+.a{font:700 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#FFFFFF}
+.sel{stroke-dasharray:1100;stroke-dashoffset:1100;animation:draw .9s ease-out .2s forwards}
+.fade{opacity:0;animation:fade .4s ease-out .9s forwards}
+.pin{opacity:0;transform-box:fill-box;transform-origin:0 100%;animation:pop .45s cubic-bezier(.3,1.4,.5,1) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fade{to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.sel,.fade,.pin{animation:none;opacity:1;stroke-dashoffset:0}}
+</style>
+<rect x="0.5" y="0.5" width="859" height="231" rx="6" fill="#F4E8E5" stroke="#E4D2CD"/>
+<rect x="1" y="1" width="858" height="230" rx="6" fill="url(#dots)"/>
+<text x="44" y="60" class="f">Frame · leamar1e</text>
+<text x="52" y="126" class="n" textLength="432" lengthAdjust="spacingAndGlyphs">Lea Dennhardt</text>
+<rect x="44" y="74" width="448" height="68" fill="none" stroke="#B71F36" stroke-width="1.5" class="sel"/>
+<g class="fade"><rect x="40" y="70" width="8" height="8" fill="#FFFFFF" stroke="#B71F36" stroke-width="1.5"/><rect x="40" y="138" width="8" height="8" fill="#FFFFFF" stroke="#B71F36" stroke-width="1.5"/><rect x="488" y="70" width="8" height="8" fill="#FFFFFF" stroke="#B71F36" stroke-width="1.5"/><rect x="488" y="138" width="8" height="8" fill="#FFFFFF" stroke="#B71F36" stroke-width="1.5"/>
+  <rect x="230.0" y="152" width="76" height="20" rx="4" fill="#B71F36"/>
+  <text x="268.0" y="166" class="d" text-anchor="middle">448 × 68</text>
+</g>
+<text x="52" y="206" class="s1">Business AI · data · UX</text>
+<g class="pin" style="animation-delay:0.70s">
+  <rect x="578" y="58" width="260" height="30" rx="8" fill="#8D192B" opacity="0.10"/>
+  <rect x="576" y="56" width="260" height="30" rx="8" fill="#FFFFFF"/>
+  <text x="589" y="75.5" class="b" textLength="234" lengthAdjust="spacingAndGlyphs">User research for a mobile Joule UI</text>
+  <circle cx="554" cy="71" r="14" fill="#B71F36"/>
+  <rect x="540" y="71" width="14" height="14" fill="#B71F36"/>
+  <text x="554" y="76" class="a" text-anchor="middle">L</text>
+</g>
+<g class="pin" style="animation-delay:0.95s">
+  <rect x="598" y="126" width="240" height="30" rx="8" fill="#8D192B" opacity="0.10"/>
+  <rect x="596" y="124" width="240" height="30" rx="8" fill="#FFFFFF"/>
+  <text x="609" y="143.5" class="b" textLength="214" lengthAdjust="spacingAndGlyphs">Designed DHBW&#x27;s app store wizard</text>
+  <circle cx="574" cy="139" r="14" fill="#B71F36"/>
+  <rect x="560" y="139" width="14" height="14" fill="#B71F36"/>
+  <text x="574" y="144" class="a" text-anchor="middle">L</text>
+</g>
+</svg>
