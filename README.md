@@ -23,13 +23,11 @@ At SAP I prototype AI features, such as an agent for compliance checks, and I'm 
 
 ## Projects
 
-| Project | What I did | Stack |
-|---|---|---|
-| [DHBW App Store](https://github.com/DHBW-AppStore-T3/frontend) | Students and lecturers deploy course apps as pods in the university cluster. I built the deployment wizard, the admin view and the catalog filters (~45 pull requests). | React, TypeScript, Vite, Tailwind, Vitest, Kubernetes |
-| [f1-tyre-strategy](https://github.com/leamar1e/f1-tyre-strategy) | Models tyre wear from OpenF1 timing data (69 races, 62,673 laps) and compares pit-stop strategies | Python, pandas, scikit-learn |
-| [anki-voice-coach](https://github.com/leamar1e/anki-voice-coach) | Answer Anki flashcards out loud; Claude rates each answer Again, Hard, Good or Easy | JavaScript, Claude API, Playwright |
-| [Point-of-sale system](https://github.com/Kassenprojekt-Mathis/im-prinzip-das-frontend) | Checkout app with barcode scanner, receipt printer and a smart lamp that turns red for age checks | Electron, React, Tailwind |
-| [Family Dashboard](https://github.com/Kalousu/family-dashboard-frontend) | Built the landing page, family registration, timetable and admin views | React, TypeScript, Tailwind |
+<a href="https://github.com/leamar1e/f1-tyre-strategy"><img src="assets/projects/f1-tyre-strategy.svg" width="100%" alt="f1-tyre-strategy"></a>
+<p>
+<a href="https://github.com/DHBW-AppStore-T3/frontend"><img src="assets/projects/app-store.svg" width="49%" alt="DHBW App Store"></a>
+<a href="https://github.com/leamar1e/anki-voice-coach"><img src="assets/projects/anki-voice-coach.svg" width="49%" alt="anki-voice-coach"></a>
+</p>
 
 ## Top Contributed Repos
 ![](https://github-contributor-stats.vercel.app/api?username=leamar1e&limit=5&theme=rose&combine_all_yearly_contributions=true)
